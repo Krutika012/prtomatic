@@ -72,7 +72,7 @@ export default function AIAutomationBanner() {
           <div 
             className="absolute inset-0 bg-cover bg-center bg-no-repeat"
             style={{
-              backgroundImage: 'url(/images/ban.jpg)',
+              backgroundImage: 'url(/images/pre-ban.png)',
             }}
           ></div>
           {/* Dark overlay for better text readability - Gradient from left to right */}
@@ -81,34 +81,15 @@ export default function AIAutomationBanner() {
           <div className="absolute inset-0 bg-black/30"></div>
         </div>
 
-        {/* Floating Statistics Overlay - Top Right (Below Header) */}
-        <motion.div 
-          className="absolute top-24 lg:top-28 right-4 lg:right-8 bg-white/10 backdrop-blur-xl rounded-2xl p-4 border border-white/20 shadow-xl z-30"
-          initial={{ opacity: 0, scale: 0.8 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 0.8, delay: 0.5 }}
-        >
-          <div className="flex items-center gap-3 mb-3">
-            <div className="flex -space-x-2">
-              <div className="w-8 h-8 rounded-full bg-gradient-to-br from-[#57a8bd] to-cyan-600 border-2 border-white"></div>
-              <div className="w-8 h-8 rounded-full bg-gradient-to-br from-blue-500 to-cyan-500 border-2 border-white"></div>
-              <div className="w-8 h-8 rounded-full bg-gradient-to-br from-cyan-400 to-blue-400 border-2 border-white"></div>
-            </div>
-            <CheckCircle2 className="w-5 h-5 text-[#57a8bd]" />
-          </div>
-          <div className="text-white">
-            <div className="text-xl font-bold">80K+</div>
-            <div className="text-xs text-gray-300">Projects Delivered</div>
-          </div>
-        </motion.div>
 
-        {/* Content Container - Right Bottom Positioned */}
-        <div className="relative z-10 min-h-screen flex items-end justify-end px-4 sm:px-6 lg:px-8 py-20 pb-32">
+
+        {/* Content Container - Centered */}
+        <div className="relative z-10 min-h-screen flex items-center justify-center px-4 sm:px-6 lg:px-8 py-20">
           <div className="max-w-2xl w-full">
             
-            {/* Text Content - Right Bottom */}
+            {/* Text Content - Center */}
             <motion.div 
-              className="space-y-4 z-20 text-center mb-4"
+              className="space-y-4 z-20 text-center"
               initial={{ opacity: 0, y: 50 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8 }}

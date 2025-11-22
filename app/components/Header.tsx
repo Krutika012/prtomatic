@@ -39,7 +39,7 @@ export default function Header() {
             <a href="#home" className="flex items-center gap-2 group">
               {/* Default Logo - Shown when not scrolled */}
               {!isScrolled && (
-                <div className="w-50 h-50 transform group-hover:rotate-12 transition-transform duration-300 relative">
+                <div className="w-50 h-50 relative">
                   <Image 
                     src="/images/Group 1321318341.png" 
                     alt="Pritomatic Logo" 
@@ -52,7 +52,7 @@ export default function Header() {
               )}
               {/* Sticky Logo - Shown when scrolled (Replace with your second logo path) */}
               {isScrolled && (
-                <div className="w-32 h-32 transform group-hover:rotate-12 transition-transform duration-300 relative">
+                <div className="w-42 h-42 relative">
                   <Image 
                     src="/images/Frame 2147224158.svg" 
                     alt="Pritomatic Logo Sticky" 

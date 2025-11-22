@@ -301,6 +301,23 @@ export default function ContactSection() {
                   )}
                 </div>
                 
+                {/* Consent Checkbox */}
+                <div className="flex items-start gap-3">
+                  <input
+                    type="checkbox"
+                    id="consent"
+                    required
+                    className="mt-1 w-5 h-5 rounded border-2 border-[#57a8bd]/30 bg-gray-900/50 text-cyan-400 focus:ring-2 focus:ring-cyan-400 focus:ring-offset-2 focus:ring-offset-gray-800 cursor-pointer transition-all duration-300 checked:bg-cyan-400 checked:border-cyan-400"
+                  />
+                  <label htmlFor="consent" className="text-gray-300 text-sm leading-relaxed cursor-pointer">
+                    I agree to the{' '}
+                    <a href="#" className="text-cyan-400 hover:text-cyan-300 underline transition-colors">
+                      Privacy Policy
+                    </a>
+                    {' '}and consent to being contacted by Pritomatic Technologies regarding my inquiry.
+                  </label>
+                </div>
+                
                 <button
                   type="submit"
                   className="group w-full px-8 py-5 bg-gradient-to-r from-[#57a8bd] via-cyan-500 to-cyan-600 text-white font-bold rounded-xl hover:shadow-2xl hover:shadow-cyan-500/50 hover:scale-105 transition-all duration-300 flex items-center justify-center gap-3 text-lg"
